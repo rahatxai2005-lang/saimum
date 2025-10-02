@@ -1,0 +1,25 @@
+# Laravel / PHP
+/vendor/
+/node_modules/
+/.env
+/.env.*
+/.phpunit.result.cache
+/bootstrap/cache/*
+/storage/*
+!/storage/app/.gitignore
+!/storage/framework/.gitignore
+!/storage/logs/.gitignore
+
+# IDE / OS
+/.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/public/storage
+/public/hot
+
+# Logs & cache
+*.log
+/cache/
